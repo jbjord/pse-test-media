@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "id": "iso-9241-391-2016",
+  "family": "iso",
+
+  "references": [
+    {
+      "title": "ISO 9241-391:2016",
+      "url": "https://www.iso.org/standard/56350.html",
+      "notes": "paid standard"
+    }
+  ],
+
+  "rationale":
+    "Introduced to represent ISO 9241-391 evaluations.",
+
+  "name": "ISO 9241-391:2016 Profile",
+
+  "publisher": "ISO",
+
+  "type": "evaluation_profile",
+
+  "supported_finding_types": [
+    "red_flash",
+    "luminance_flash"
+  ],
+
+  "supported_content_profiles": [
+    "sdr"
+  ],
+
+  "thresholds": {
+    "flash_count": {
+      "max_per_second": 3,
+      "cap_per_second": 65,
+      "source": {
+        "document": "ISO 9241-391:2016",
+        "section": "5.2.1.c & 5.2.3.c",
+        "authority": "normative"
+      }
+    },
+    "flash_area": {
+      "max_fraction": 0.25,
+      "reference_viewport": {
+        "width": "screen_width",
+        "height": "screen_height"
+      },
+      "source": {
+        "document": "ISO 9241-391:2016",
+        "section": "5.2.1.b & 5.2.3.b",
+        "authority": "normative"
+      }
+    },
+    "luminance_flash_sdr": {
+      "delta_luminance": 20,
+      "ignore_if_darker_state_exceeds": 160,
+      "units": "cd/m^2",
+      "source": {
+        "document": "ISO 9241-391:2016",
+        "section": "5.2.1.a",
+        "authority":"normative"
+      }
+    },
+    "red_flash": {
+      "saturated_red": {
+        "method": "iso_harmonized",
+        "source": {
+          "document": "ISO 9241-391:2016",
+          "section": "Annex E",
+          "authority": "informative"
+        }
+      },
+      "state_difference": {
+        "method": "iso_harmonized",
+        "source": {
+          "document": "ISO 9241-391:2016",
+          "section": "5.2.3.a",
+          "authority": "normative"
+        }
+      }
+    }
+  },
+
+  "description":
+    "ISO 9241-391:2016 requirements and compliance test methods for reducing the risk of photosensitive seizures from visual content.",
+
+  "notes": [
+    "Published standard.",
+    "Uses luminance and red flash criteria based on absolute luminance measurements."
+  ]
+}
