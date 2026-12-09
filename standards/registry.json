@@ -1,0 +1,7 @@
+{
+  "wcag22": "w3c/wcag22.json",
+  "wcag20": "w3c/wcag21-2008.json",
+  "ofcom2017": "ofcom/ofcom2017.json",
+  "itu-r-bt1702-2": "itu-r/bt1702-2.json",
+  "iso9241-391-2016": "iso/iso9241-391-2016.json"
+}
