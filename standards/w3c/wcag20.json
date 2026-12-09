@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "id": "wcag20",
+  "family": "wcag",
+
+  "references": [
+    {
+      "title": "WCAG 2.0",
+      "url": "https://www.w3.org/TR/2008/REC-WCAG20-20081211/"
+    },
+    {
+      "title": "WCAG 2.1",
+      "url": "https://www.w3.org/TR/2018/REC-WCAG21-20180605/",
+      "notes":
+        "Historical interpretations prior to ISO harmonization. Updates in 2023 and later included ISO harmonization."
+    }
+  ],
+
+  "rationale":
+    "Represents historical WCAG flashing evaluations using the Harding/Binnie red threshold.",
+
+  "name": "WCAG Legacy Flashing Profile",
+
+  "publisher": "W3C",
+
+  "criterion": {
+    "id": "2.3.1",
+    "name": "Three Flashes or Below Threshold",
+    "level": "A"
+  },
+
+  "type": "evaluation_profile",
+
+  "supported_finding_types": [
+    "red_flash",
+    "luminance_flash"
+  ],
+
+  "supported_content_profiles": [
+    "sdr"
+  ],
+
+  "thresholds": {
+    "flash_count": {
+      "max_per_second": 3,
+      "source": {
+        "document": "WCAG 2.0",
+        "section": "Success Criterion 2.3.1",
+        "authority": "normative"
+      }
+    },
+    "flash_area": {
+      "max_fraction": 0.25,
+      "source": {
+        "document": "WCAG 2.0",
+        "section": "General flash and red flash thresholds",
+        "authority": "normative"
+      },
+      "reference_viewport": {
+        "width": 341,
+        "height": 256,
+        "units": "pixels_at_1024x768",
+        "source": {
+          "document":"WCAG 2.0",
+          "section": "General flash and red flash thresholds",
+          "note": 1,
+          "authority": "informative"
+        }
+      }
+    },
+    "luminance_flash_sdr": {
+      "delta_luminance": 0.1,
+      "ignore_if_darker_state_exceeds": 0.8,
+      "units": "relative_luminance",
+      "source": {
+        "document": "WCAG 2.0",
+        "section": "General flash and red flash thresholds",
+        "authority":"normative"
+      }
+    },
+    "red_flash": {
+      "saturated_red": {
+        "method": "iso_harmonized",
+        "source": {
+          "document": "WCAG 2.0",
+          "section": "General flash and red flash thresholds",
+          "note": 3,
+          "authority": "informative"
+        }
+      },
+      "state_difference": {
+        "method": "harding_binnie_2002",
+        "source": {
+          "document": "WCAG 2.0",
+          "section": "General flash and red flash thresholds",
+          "note": 3,
+          "authority": "informative"
+        }
+      }
+    }
+  },
+
+  "description":
+    "WCAG Success Criterion 2.3.1 using the legacy Harding & Binnie 2002 red flash threshold interpretation.",
+
+  "notes": [
+    "Represents WCAG evaluations that use the Harding & Binnie 2002 WCAG interpretations."
+  ]
+}
