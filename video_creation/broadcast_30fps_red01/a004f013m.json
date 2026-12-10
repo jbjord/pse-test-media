@@ -1,6 +1,8 @@
 {
+    "id": "a004f013m",
     "framerate": 30,
     "colormodel": "sRGBA",
+    "dynamic_range": "sdr",
     "bgcolor": "(56,56,56,255)",
     "pattern": [
         {
@@ -9,10 +11,27 @@
         }
     ],
     "expected_result": {
-        "trace24": "pass",
-        "wcag2_2": "pass",
+        "trace24": "fail",
+        "wcag22": "fail",
         "ofcom2017": "pass",
-        "itu_r1702_4": "pass",
-        "iso": "pass"
-    }
+        "itu-r-1702-2": "pass",
+        "iso-9241-391-2016": "pass"
+    },
+    "findings": {
+        "r1": {
+            "type": "red_flash",
+            "firstFrame": 30,
+            "lastFrame": 31
+        }
+    },
+    "evaluations": {
+        "trace24": {
+            "supporting_findings": ["r1"]
+        },
+        "wcag22": {
+            "supporting_findings": ["r1"]
+        }
+    },
+
+    "schema_version": "1.1"
 }

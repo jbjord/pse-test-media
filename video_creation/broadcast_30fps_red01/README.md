@@ -1,7 +1,7 @@
 # Broadcast red flash set 01
 
  - **File:** broadcast_30fps_red01.csv
- - **Standard:** iso, itu_r1702, ofcom 
+ - **Standard:** iso-9241-391-2016, itu-r-1702-2, ofcom2017 
  - **Flash type:** Red 
  - **Frame rate:** 30 fps
  - **Dynamic range:** SDR
