@@ -1,6 +1,7 @@
 {
+    "id": "f006dr003m",
     "framerate": 30,
-    "colormodel": "sRGBA",
+    "dynamic_range": "sdr",
     "bgcolor": "(101,101,101,255)",
     "pattern": [
         {
@@ -10,9 +11,12 @@
     ],
     "expected_result": {
         "trace24": "pass",
-        "wcag2_2": "pass",
+        "wcag22": "pass",
         "ofcom2017": "pass",
-        "itu_r1702_4": "pass",
-        "iso": "pass"
-    }
+        "itu-r-1702-2": "pass",
+        "iso-9241-391-2016": "pass",
+        "note": "one transition in the sequence (frames 6-7) does not exceed the 0.2 u'v' chromaticity difference threshold"
+    },
+
+    "schema_version": "1.1"
 }
